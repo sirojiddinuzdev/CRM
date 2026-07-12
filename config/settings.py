@@ -120,3 +120,7 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
 STATIC_URL = 'static/'
+
+from decouple import config
+BOT_TOKEN = config('BOT_TOKEN')
+ADMIN_ID = config('ADMIN_ID', cast=int)
